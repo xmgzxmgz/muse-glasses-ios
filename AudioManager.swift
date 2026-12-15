@@ -32,7 +32,7 @@ final class AudioManager: NSObject, ObservableObject {
             try session.setCategory(
                 .playAndRecord,
                 mode: .voiceChat,
-                options: [.allowBluetoothHFP, .allowBluetoothA2DP]
+                options: [.allowBluetooth, .allowBluetoothA2DP]
             )
             try session.setActive(true)
         } catch {
