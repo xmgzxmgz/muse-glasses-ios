@@ -14,10 +14,23 @@ targets:
           - README.md
           - project.yml
           - .github
+          - .git
           - build
           - Payload
     info:
       path: Info.plist
+      properties:
+        CFBundleDisplayName: Muse 眼鏡
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSMicrophoneUsageDescription: 用眼鏡的麥克風錄語音筆記給 Muse。
+        NSBluetoothAlwaysUsageDescription: 掃描小米 AI 眼鏡的 BLE 服務，確認 iOS 能否直接控制眼鏡。
+        UIBackgroundModes:
+          - audio
+          - bluetooth-central
+        UILaunchStoryboardName: ""
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.xiamu.museglasses
